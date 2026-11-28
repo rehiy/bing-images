@@ -1,3 +1,5 @@
+20261128 | [Old town and Vltava River, Prague, Czechia (© Lara_Uhryn/Getty Images)](https://cn.bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_UHD.jpg)
+
 20261117 | [Trail of the Cedars, Glacier National Park, Montana (© DBushue Photography/Getty Images)](https://cn.bing.com/th?id=OHR.TrailCedars_EN-US2240500417_UHD.jpg)
 
 20261116 | [Gila Cliff Dwellings National Monument, New Mexico (© Chiara Salvadori/Getty Images)](https://cn.bing.com/th?id=OHR.GilaCliff_EN-US2139490645_UHD.jpg)
