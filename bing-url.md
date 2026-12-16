@@ -1,5 +1,7 @@
 20261215 | [Christmas market in the Ravenna Gorge, Black Forest, Germany (© Arnulf Hettrich/Getty Images)](https://cn.bing.com/th?id=OHR.BlackForest_EN-US3776423690_UHD.jpg)
 
+20261215 | [Christmas market in the Ravenna Gorge, Black Forest, Germany (© Arnulf Hettrich/Getty Images)](https://cn.bing.com/th?id=OHR.BlackForest_EN-US3776423690_UHD.jpg)
+
 20261213 | [Icelandic horses at sunset (© Jude Limage/Getty Images)](https://cn.bing.com/th?id=OHR.FourGait_EN-US3037551528_UHD.jpg)
 
 20261212 | [Poinsettia plant (© egiadone/Getty Images)](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_EN-US2807284454_UHD.jpg)
