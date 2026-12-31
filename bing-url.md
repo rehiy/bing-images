@@ -1,3 +1,5 @@
+20261231 | [Big Ben at midnight on New Year's Eve, London, England (© oversnap/Getty Images)](https://cn.bing.com/th?id=OHR.LondonNYE_EN-US8154555850_UHD.jpg)
+
 20261230 | [Rocca Calascio castle, Abruzzo, Italy (© Robert Harding/Adobe Stock)](https://cn.bing.com/th?id=OHR.CastleCalascio_EN-US8069987053_UHD.jpg)
 
 20261229 | [Chocolate Hills in Bohol, Philippines (© Maciej Rutkowski/Getty Images)](https://cn.bing.com/th?id=OHR.BoholHills_EN-US7945485029_UHD.jpg)
